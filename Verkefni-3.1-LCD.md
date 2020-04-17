@@ -1,17 +1,21 @@
 ## Hver er helsti munurinn á Character LCDs og Graphical LCDs?
 
-character lcds er aðalega til að sýna texta og er með færi pixla heldur en graphical lcds. graphical lcds eru oftar flóknari og þurfa fleiri pina.
+character lcds sýna texta og hafa færi pixla heldur en graphical lcds. graphical lcds þurfa fleiri pina.
 
 ## Hvað gerir RS pinninn á LCD?
 
-sendir skipanir og uplisyngar frá arduinoinum
+sendir skipanir frá arduino
 
 ## Afhverju þarf að tengja RW pinna í jörð ef við erum ekki að nota hann?
 
-það lættur skjáinn fara í móttökunar stilingu
+það lættur skjáinn mótaka upplýsingar.
 
 ## Hvað er hægt að birta marga stafi í LCD1602?
 
-2*16=32 stafir
+2*16 sem samsvarar 32 stöfum 
 
 ## Ahverju þarf að stýra LCD1602 með nokkrum pinnum (4 eða 8) á sama tíma? útskýrðu!
+
+hver pinni sinnir mismunandi verkefnum. RW pinnin sendir upplýsingar frá skjánum og RS mótekur Arduino upplýsingar. ekki er nauðsynlegt að nota alla pinna í öll verkefnin.
+
+
